@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Best Excuse Wins (make.fun) — writes one excuse for a missed deadline.
 
-The line is a single sentence, 132 characters, within the kit gate of
+The line is a single sentence, 125 characters, within the kit gate of
 1 to 140 characters.
 """
 
@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "I was in a meeting about this deadline when it passed, because we spent "
-    "the whole time discussing why deadlines keep getting missed."
+    "the whole time arguing about who missed the last one."
 )
 
 
